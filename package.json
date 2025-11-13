@@ -1,0 +1,27 @@
+{
+  "name": "eleventy-plugin-mermaid-ascii",
+  "version": "1.0.0",
+  "description": "Eleventy plugin to convert mermaid to ascii diagrams.",
+  "main": "index.js",
+  "directories": {
+    "example": "example"
+  },
+  "scripts": {
+    "test": "test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/timBrockman/eleventy-plugin-mermaid-ascii.git"
+  },
+  "keywords": [
+    "eleventy",
+    "mermaid",
+    "ascii"
+  ],
+  "author": "Tim Brockman",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/timBrockman/eleventy-plugin-mermaid-ascii/issues"
+  },
+  "homepage": "https://github.com/timBrockman/eleventy-plugin-mermaid-ascii#readme"
+}
